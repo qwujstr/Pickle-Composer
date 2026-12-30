@@ -1,4 +1,7 @@
-# Pickle Composer
+<div align="center">
+  <img width="200" height="200" alt="PickleLogo" src="https://github.com/user-attachments/assets/826b1a5b-8c61-4eed-a973-bed781545a35" />
+  <h1>Pickle Composer</h1>
+</div>
 
 A dockable panel for EffectCraft on Windows. Preview and apply editable presets, search media, save favorites and insert clips at the playhead.
 
