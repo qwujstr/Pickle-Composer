@@ -1,7 +1,12 @@
 <div align="center">
   <img width="200" height="200" alt="PickleLogo" src="https://github.com/user-attachments/assets/826b1a5b-8c61-4eed-a973-bed781545a35" />
   <h1>Pickle Composer</h1>
+  <a href="https://donatepay.eu/don/qwu">
+    <img src="https://img.shields.io/badge/Donate-2ea44f?style=flat-square" alt="Donate" />
+  </a>
 </div>
+
+
 
 A dockable panel for EffectCraft on Windows. Preview and apply editable presets, search media, save favorites and insert clips at the playhead.
 
@@ -17,4 +22,4 @@ A dockable panel for EffectCraft on Windows. Preview and apply editable presets,
 - Open **Window → Pickle Composer.jsx**, then **Clips → Link Clips** and select the extracted `Clips` folder.
 - **Optional** — run `Pickle Composer.exe` once per session to audition sounds or preview presets on your own images.
 
-[Donate](https://donatepay.eu/don/qwu)
+
