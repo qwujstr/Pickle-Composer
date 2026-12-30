@@ -12,7 +12,8 @@ A dockable panel for EffectCraft on Windows. Preview and apply editable presets,
 
 - **500 presets** — 144 transitions, 105 overlays, 64 motion and 3D animations, 44 title styles and text animations, 48 color grades, 34 lighting presets and 61 effects.
 - **2,238 media files** — 895 sounds, 1,240 images and 103 videos. The collection includes 434 media overlays.
-
+- 100% vibecoded (but works)
+  
 ![Pickle Composer open in EffectCraft with the Presets tab selected](interface.png)
 
 ## Installation
